@@ -1,0 +1,24 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #FCF5EE;
+    color : #432323;
+}
+
+.main{
+    width: 35%;
+    margin: auto;
+    background-color: #FFC4C4;
+    margin-top: 10%;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    padding: 10%;
+    border-radius: 25px;
+}
+
